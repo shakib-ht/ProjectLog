@@ -68,7 +68,41 @@ body{background:#0b0b0b}.top-glow{background:radial-gradient(ellipse at 50% 0%,r
 .demo-info .btn{margin-top:auto}
 @media(max-width:760px){.demo-layout{grid-template-columns:1fr}.demo-info{padding:22px}.demo-gif{max-height:500px}.demo-info-icon{width:54px;height:54px;margin-bottom:15px}}
 @media(max-width:650px){.demo-section{padding:12px 0 30px}.demo-heading{align-items:flex-start;flex-direction:column;gap:10px}.demo-topbar{padding:12px}.demo-caption{align-items:flex-start;flex-direction:column}.demo-info h3{font-size:21px}}
+.brand-logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin: 24px auto;
+    text-align: center;
+}
 
+.brand-logo img {
+    width: 88px;
+    height: 88px;
+    object-fit: contain;
+}
+
+.brand-logo span {
+    color: #e56b2f;
+    font: 10px ui-monospace, monospace;
+    letter-spacing: .06em;
+}
+  .brand-logo img {
+    position: relative;
+    filter: drop-shadow(0 0 12px #e56b2f55);
+    animation: logo-wave 5s ease-in-out infinite alternate;
+}
+
+@keyframes logo-wave {
+    from {
+        filter: drop-shadow(0 0 5px #e56b2f33);
+    }
+    to {
+        filter: drop-shadow(0 0 20px #e56b2f99);
+    }
+}
 </style>
 </head>
 <body>
@@ -86,7 +120,12 @@ body{background:#0b0b0b}.top-glow{background:radial-gradient(ellipse at 50% 0%,r
 <main id="top">
 <section class="hero">
   <div class="wrap">
-    <div class="eyebrow"><span class="dot"></span> YOUR WORK, WITH A CLEARER VIEW</div>
+    <div class="eyebrow">
+      <div class="brand-logo">
+    <img src="icon-v2.0.0.png" alt="ProjectLog Logo">
+    <span>New Rust build is coming soon · v2.0.0</span>
+</div>
+    </div>
     <h1>Every project has a story.<br><span class="gradient">Keep it moving.</span></h1>
     <p class="hero-copy">ProjectLog is your focused desktop workspace for organizing projects, tracking progress, and keeping the details that move your ideas forward—all in one place.</p>
     <div class="hero-actions">
