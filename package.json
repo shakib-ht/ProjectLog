@@ -50,7 +50,7 @@
     "publish": [
       {
         "provider": "github",
-        "owner": "sakib-12345",
+        "owner": "shakib-ht",
         "repo": "ProjectLog",
         "releaseType": "release"
       }

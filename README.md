@@ -32,7 +32,7 @@ ProjectLog is a desktop application built with Electron, HTML, CSS, and JavaScri
 
 Get ProjectLog for Windows from the GitHub Releases page.
 
-[**Download ProjectLog for Windows**](https://github.com/sakib-12345/ProjectLog/releases/latest)
+[**Download ProjectLog for Windows**](https://github.com/shakib-ht/ProjectLog/releases/latest)
 
 1. Open the latest release.
 2. Download the `.exe` installer from the **Assets** section.
@@ -69,7 +69,7 @@ Get ProjectLog for Windows from the GitHub Releases page.
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/sakib-12345/ProjectLog.git
+git clone https://github.com/shakib-ht/ProjectLog.git
 ```
 
 ### 2. Open the project directory
@@ -205,7 +205,7 @@ This project is licensed under the MIT License if the repository includes an MIT
 
 **Shakib Hossain Tahmid**
 
-- GitHub: [@sakib-12345](https://github.com/sakib-12345)
+- GitHub: [@shakib-ht](https://github.com/shakib-ht)
 - Portfolio: [shakibhossaintahmid.vercel.app](https://shakibhossaintahmid.vercel.app)
 
 ---
